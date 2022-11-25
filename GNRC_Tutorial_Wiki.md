@@ -8,7 +8,7 @@ Data types signify at least 3 important attributes of numbers used by computers:
 * Whether they may contain _decimal points_  (no decimal point = only integer numbers,  has decimal point = integers and decimals)
 
 GNRC has adopted a convenient convention of associating data types with "colors". You cannot connect blocks of different data types directly (with different color connectors).  Data type conversions must be done first, with special conversion blocks that take one data type in, and output the desired data type, these blocks have different input and output "colors":
-![https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_short_to_float.png](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_short_to_float.png)
+https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_short_to_float.png
 
 
 The data types in the *-decode suite and GNRC have overlap, but are not identical. Following are a list of common data types used and their GNRC name, GNRC block identifying color, associated file name extensions, numerical range, and example of where it might be used (this list is NOT all inclusive, and only contains data types commonly used in processing *-decode files):

@@ -23,6 +23,7 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
   * Numerical range:  0 to 255
   * Where used: cx card 8 bit capture
   * Integer only
+***
 ![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_char.PNG)
 * Signed 8 bit:
   * GNRC name: char
@@ -31,7 +32,8 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
   * Numerical range: -128 to +127
   * Where used:  FL2K raw input file (fl2k_file2 forked by Vrunk11 can accept more data types)
   * Integer only
-![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_u16.PNG)
+***
+![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_u16.png)
 * Unsigned 16 bit
   * GNRC name: **_NONE_**, GNRC does not natively support this data type, but there is a work-around (described later), sometimes referred to as ushort
   * GNRC color: NONE, not natively supported in GNRC (see note 2 below)
@@ -39,7 +41,8 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
   * Numerical range: 0 to 65,536
   * Where used: cx card 16 bit capture and .tbc files
   * Integer only
-![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_short.PNG)
+***
+![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_short.png)
 * Signed 16 bit
   * GNRC name: short
   * GNRC color: yellow
@@ -47,7 +50,8 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
   * Numerical range: -32,768 to +32,767 
   * Where used: DdD raw capture
   * Integer only
-![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_float.PNG)
+***
+![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_float.png)
 * Float 32 bit
   * GNRC name: float (32 bit is implied, but 64 bit float does exist)
   * GNRC color: orange
@@ -55,7 +59,8 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
   * Numerical range:  "it's complicated..."  3.4e+38 to 3.4e+38  (see Note 3 below)
   * Where used: inside GNRC for processing, storing SDR file captures
   * Integers and Decimals
-![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_complex.PNG)
+***
+![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_complex.png)
 * Complex Float 32 bit (which uses 2 
 
 > Note 3: In a lot of contexts (like .WAV files) "float" usually represents -1.0000000 to + 1.0000000, and people often get used to that, and always think of float to only include that range. Float (float32) however, can actually have a much bigger range.  The range is big enough that it can contain all the values of the aforementioned data types. The nitty gritty details of float data types is outside the scope of this wiki, see: https://en.wikipedia.org/wiki/Single-precision_floating-point_format

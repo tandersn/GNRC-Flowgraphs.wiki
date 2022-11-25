@@ -1,4 +1,4 @@
-##Data Types
+## Data Types
 
 Data types are very important in GNU Radio Companion, and in the the *-decode projects. This section will give an overview of data types used in GNRC and *-decode.  If you want more info, you should look elsewhere for detailed documentation. 
 

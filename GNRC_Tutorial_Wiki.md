@@ -20,7 +20,7 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 * GNRC color: purple (see note 1 below)
 * Common raw file extensions: .u8 and .r8
 * Numerical range:  0 to 255
-* Where used: cx card 8 bit capture
+* Commonly used: cx card 8 bit capture
 * Integer only
 ***
 ### Signed 8 bit:
@@ -29,7 +29,7 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 * GNRC color: purple (see note 1 below)
 * Common raw file extension: .s8
 * Numerical range: -128 to +127
-* Where used:  FL2K raw input file (fl2k_file2 forked by Vrunk11 can accept more data types)
+* Commonly used:  FL2K raw input file (fl2k_file2 forked by Vrunk11 can accept more data types)
 * Integer only
 ***
 ### Unsigned 16 bit
@@ -38,7 +38,7 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 * GNRC color: NONE, not natively supported in GNRC (see note 2 below)
 * Common raw file extensions: .u16 and .tbc
 * Numerical range: 0 to 65,536
-* Where used: cx card 16 bit capture and .tbc files
+* Commonly used: cx card 16 bit capture and .tbc files
 * Integer only
 ***
 ### Signed 16 bit
@@ -47,7 +47,7 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 * GNRC color: yellow
 * Common raw file extensions: .s16 (also .raw by DdD application, but other programs, like audacity and ffmpeg, do not explicitly make this association)
 * Numerical range: -32,768 to +32,767 
-* Where used: DdD raw capture
+* Commonly used: DdD raw capture
   * Integer only
 ***
 ### Float 32 bit
@@ -56,14 +56,17 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 * GNRC color: orange
 * Common raw file extensions: .rf
 * Numerical range:  "it's complicated..."  3.4e+38 to 3.4e+38  (see Note 3 below)
-* Where used: inside GNRC for processing, storing SDR file captures
+* Commonly used: inside GNRC for processing, storing SDR file captures
 * Integers and Decimals
 ***
 ### Complex Float 32 bit (which uses 2 float 32 items interleaved Note 4)
 ![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_complex.png)
 
-
+> Note 1: GNRC uses purple for BOTH uchar and char (usigned 8 bit and signed bit). This can lead to issues if you aren't careful. Some blocks don't care between the 2 and only refer to them both as "byte" (file source, file sink). Some blocks don't support this data type at all, so best to convert to something else first thing, or last thing if you need output (multiply constant).
+> Note 2: u16 is commonly used in relation to the *-decode project. I have found a way to input u16 files by reading in 2 bytes, multiplying one, and then adding the values. We will get to this below. I also found a way to output u16, however it is so complicated i recommend you just output s16 and if you need u16, convert with `sox`.
 > Note 3: In a lot of contexts (like .WAV files) "float" usually represents -1.0000000 to + 1.0000000, and people often get used to that, and always think of float to only include that range. Float (float32) however, can actually have a much bigger range.  The range is big enough that it can contain all the values of the aforementioned data types. The nitty gritty details of float data types is outside the scope of this wiki, see: https://en.wikipedia.org/wiki/Single-precision_floating-point_format
+> Note 4: _Complex_ number are... complicated. Complex numbers are a set of 2 numbers, which in this context, represent 2 different sample points of a signal exactly 90 degrees from each other related to the sample rate. These 2 numbers are often refereed to as IQ (In-phase and Quadrature), but NOT to be confused with the IQ term related to NTSC color. It's a chicken and egg thing, NTSC color is IQ, but IQ is not always NTSC color. Some blocks in GNRC only work with complex numbers (like filters and such). We use a special "hilbert transform" block to generate the second number when we don't have it.  The explanation of how all this works, is way way beyond the scope of this page, and i suggest further reading if you are interested. You don't have to completely understand this to work with GNRC though, so maybe save that for later...
+
 
 
 

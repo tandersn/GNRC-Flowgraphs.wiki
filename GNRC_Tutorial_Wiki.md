@@ -9,13 +9,38 @@ Data types signify 3 important attributes of numbers used by computers:
 
 The data types in the *-decode suite and GNRC have overlap, but are not identical. Following are a list of common data types used and their  GNRC name, associated file name extensions, numerical range, and example of where it might be used (this list is NOT all inclusive, and only contains data types commonly used in processing *-decode files):
 
-* Unsigned 8 bit
+* Unsigned 8 bit:
   * GNRC name: uchar
-  * Common file extensions: .u8 and .r8
+  * Common raw file extensions: .u8 and .r8
   * Numerical range:  0 to 255
   * Where used: cx card 8 bit capture
-* Signed 8 bit, char, .s8, -128 to +127,  FL2K raw input file 
-* Unsigned 16 bit, .u16 and .tbc, ushort (note 1), 0 to 65,536, cx card 16 bit capture, .tbc file
-* Signed 16 bit, short,  -32,768 to +32,767 
+  * Integer only
+* Signed 8 bit:
+  * GNRC name: char
+  * Common raw file extension: .s8
+  * Numerical range: -128 to +127
+  * Where used:  FL2K raw input file (fl2k_file2 forked by Vrunk11 can accept more data types)
+  * Integer only
+* Unsigned 16 bit
+  * GNRC name: **_NONE_**, GNRC does not natively support this data type, but there is a work-around (described later), sometimes referred to as ushort
+  * Common raw file extensions: .u16 and .tbc
+  * Numerical range: 0 to 65,536
+  * Where used: cx card 16 bit capture and .tbc files
+  * Integer only
+* Signed 16 bit
+  * GNRC name: short
+  * Common raw file extensions: .s16 (also .raw by DdD application, but other programs, like audacity and ffmpeg, do not explicitly make this association)
+  * Numerical range: -32,768 to +32,767 
+  * Where used: DdD raw capture
+  * Integer only
+* Float 32 bit
+  * GNRC name: float (32 bit is implied, but 64 bit float does exist)
+  * Common raw file extensions: .rf
+  * Numerical range:  "it's complicated..." ( 3.4e+38 to 3.4e+38 ).\
+> In a lot of contexts (like .WAV files) "float" usually represents -1.0000000 to + 1.0000000, and people often get used to that, and always think of float to only include that range. Float (float32) however, can actually have a much bigger range.  The range is big enough that it can contain all the values of the aforementioned data types. The nitty gritty details of float data types is outside the scope of this wiki, see: https://en.wikipedia.org/wiki/Single-precision_floating-point_format
+  * Where used: inside GNRC for processing, storing SDR file captures
+  * Integers and Decimals
+
+
 
 

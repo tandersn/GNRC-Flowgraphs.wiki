@@ -14,9 +14,9 @@ GNRC has adopted a convenient convention of associating data types with "colors"
 The data types in the *-decode suite and GNRC have overlap, but are not identical. Following are a list of common data types used and their GNRC name, GNRC block identifying color, associated file name extensions, numerical range, and example of where it might be used (this list is NOT all inclusive, and only contains data types commonly used in processing *-decode files):
 
 ***
-
+### Unsigned 8 bit:
 ![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_char.PNG)
-* Unsigned 8 bit:
+
   * GNRC name: uchar
   * GNRC color: purple (see note 1 below)
   * Common raw file extensions: .u8 and .r8

@@ -48,7 +48,7 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 * Common raw file extensions: .s16 (also .raw by DdD application, but other programs, like audacity and ffmpeg, do not explicitly make this association)
 * Numerical range: -32,768 to +32,767 
 * Commonly used: DdD raw capture
-  * Integer only
+* Integer only
 ***
 ### Float 32 bit
 ![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_float.png)
@@ -61,12 +61,21 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 ***
 ### Complex Float 32 bit (which uses 2 float 32 items interleaved Note 4)
 ![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_csource_complex.png)
-
+* GNRC name: complex  (32 bit is implied, but 64 bit float does exist)
+* GNRC color: blue
+* Numerical range: (same as float)
+* Common raw file extensions: .rf (?)
+* Commonly used: inside GNRC for processing, SDR applications
+* Integers and Decimals
+***
 > Note 1: GNRC uses purple for BOTH uchar and char (usigned 8 bit and signed bit). This can lead to issues if you aren't careful. Some blocks don't care between the 2 and only refer to them both as "byte" (file source, file sink). Some blocks don't support this data type at all, so best to convert to something else first thing, or last thing if you need output (multiply constant).
+***
 > Note 2: u16 is commonly used in relation to the *-decode project. I have found a way to input u16 files by reading in 2 bytes, multiplying one, and then adding the values. We will get to this below. I also found a way to output u16, however it is so complicated i recommend you just output s16 and if you need u16, convert with `sox`.
+***
 > Note 3: In a lot of contexts (like .WAV files) "float" usually represents -1.0000000 to + 1.0000000, and people often get used to that, and always think of float to only include that range. Float (float32) however, can actually have a much bigger range.  The range is big enough that it can contain all the values of the aforementioned data types. The nitty gritty details of float data types is outside the scope of this wiki, see: https://en.wikipedia.org/wiki/Single-precision_floating-point_format
+***
 > Note 4: _Complex_ number are... complicated. Complex numbers are a set of 2 numbers, which in this context, represent 2 different sample points of a signal exactly 90 degrees from each other related to the sample rate. These 2 numbers are often refereed to as IQ (In-phase and Quadrature), but NOT to be confused with the IQ term related to NTSC color. It's a chicken and egg thing, NTSC color is IQ, but IQ is not always NTSC color. Some blocks in GNRC only work with complex numbers (like filters and such). We use a special "hilbert transform" block to generate the second number when we don't have it.  The explanation of how all this works, is way way beyond the scope of this page, and i suggest further reading if you are interested. You don't have to completely understand this to work with GNRC though, so maybe save that for later...
-
+***
 
 
 

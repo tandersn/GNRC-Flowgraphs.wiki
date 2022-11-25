@@ -79,6 +79,7 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 ## Using u16 data types in GNRC
 As mentioned before, you CAN use u16 data types in GNRC if you _make_ them yourself. The following set of blocks uses the 2 uchar components of a u16 data type to make the actual value of the u16 number.
 ![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_u16conversion.png)
+It is not imperative that you understand what is going on here, it is just taking advantage how 16 bit numbers are stored in 2 bytes. This method is used for reading 16 bit cx card captures, and for reading .tbc files. 
 
 
 ## Sample Rate

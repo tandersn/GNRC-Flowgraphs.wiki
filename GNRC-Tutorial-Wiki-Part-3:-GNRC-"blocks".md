@@ -5,7 +5,7 @@ Everything in GNRC relies on "blocks" and connecting them together. There are lo
 Sometimes you "know" the block you need, like "file source" (a simple and common block). You can click the magnifying glass symbol to open a search box, and just start typing that in the search and a list of matching blocks will be shown. If you hover the mouse over an item in the list, it will give you details:
 ![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_searchblocks.png)
 
-If you "don't know" what block you need, you can search for similar terms, like if you want some kind of GUI control, but don't know the name, you can search for "QT" in the search box (provided your in a QT GUI project, which is the default) and it will show you a list. As a last resort, you just read through all the blocks until you find the one you need. Or google can help sometimes...
+If you "don't know" what block you need, you can search for similar terms, like if you want some kind of GUI control, but don't know the name, you can search for "QT" in the search box (provided you are in a QT GUI project, which is the default) and it will show you a list. As a last resort, you just read through all the blocks until you find the one you need. Or google can help sometimes...
 
 ## Throttle Block
 The `throttle block` is useful when you need to limit the rate at which the signal is processed, this is usually used to simply limit CPU utilized, but has a special purpose in relation to the `Video SDL Sink` block (we'll address this later).

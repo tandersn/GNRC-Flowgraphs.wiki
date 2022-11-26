@@ -7,7 +7,7 @@ Different kinds of instrumentation is useful in different settings. In some case
 ![](https://github.com/tandersn/GNRC-Flowgraphs/blob/main/z_images/GNRCwiki_CVBS_waterfall_time.png)
 
 Alternately, to look at the RF captures directly, the reverse might be true:
-![](https://github.com/tandersn/GNRC-Flowgraphs/blob/main/z_images/GNRCwiki_CVBS_waterfall_time.png)
+![](https://github.com/tandersn/GNRC-Flowgraphs/blob/main/z_images/GNRCwiki_RF_waterfall_time.png)
 
 There are lots of other types of instrumentation that can be useful, test them out on your own. 
 

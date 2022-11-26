@@ -13,7 +13,7 @@ Alternately, to look at the RF captures directly, the reverse might be true:
 
 Above, what can we tell from this RF readout on the `Waterfall Sink`? 
 1. It's an LD RF signal (because of where the 4 main signal components are in the spectrum)
-2. It has an EFM track (the lower ~2Mhz is showing signal)
+2. It has an EFM track (the lower ~1.5Mhz is showing signal)
 3. It is not an AC3 disc (the 2 analog audio channels seem to symmetrical, an AC3 disc will show significant difference between the R and L analog channels.
 
 From the `Time Sink` we get a better feel of the signal amplitude. 

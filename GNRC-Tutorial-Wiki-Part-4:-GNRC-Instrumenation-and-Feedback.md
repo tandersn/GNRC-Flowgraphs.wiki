@@ -24,7 +24,9 @@ From the `Time Sink` we get a better feel of the signal amplitude.
 There are lots of other types of instrumentation that can be useful, test them out on your own. 
 
 ### Visual Display
-There is one "odd ball" GUI block in GNRC, which i am very glad for its existence, the 'Video SDL Sink`. This block can be used to display video directly in GNRC. There are few things to note about the VideoSDL:
+There is one "odd ball" GUI block in GNRC, which i am very glad for its existence, the `Video SDL Sink`. This block can be used to display video directly in GNRC. There are a few things to note about the VideoSDL:
+
+
 
 * It's relatively simplistic
 * No matter which of the 2 data types it supports that you select for the input, it wants values in the 0 - 255 range.

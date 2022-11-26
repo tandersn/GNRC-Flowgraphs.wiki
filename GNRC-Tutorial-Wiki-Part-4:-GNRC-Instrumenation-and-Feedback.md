@@ -20,8 +20,8 @@ From the `Time Sink` we get a better feel of the signal amplitude.
 
 
 
-***
 There are lots of other types of instrumentation that can be useful, test them out on your own. 
+***
 
 ### Visual Display
 There is one "odd ball" GUI block in GNRC, which i am very glad for its existence, the `Video SDL Sink`. This block can be used to display video directly in GNRC. There are a few things to note about the VideoSDL:
@@ -32,6 +32,8 @@ There is one "odd ball" GUI block in GNRC, which i am very glad for its existenc
 * No matter which of the 2 data types it supports that you select for the input, it wants values in the 0 - 255 range.
 * It will slow the graph down, so is good for preview, but disable it and it's requisite blocks for full processing. 
 * You'll want to use a throttle block with the Video SDL Sink, or you will end up with too high of a frame rate. 
+
+
 ![](https://github.com/tandersn/GNRC-Flowgraphs/blob/main/z_images/GNRCwiki_videosdl.png)
 
 

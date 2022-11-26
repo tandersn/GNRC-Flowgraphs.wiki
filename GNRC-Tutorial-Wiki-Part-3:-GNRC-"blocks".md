@@ -7,7 +7,8 @@ Sometimes you "know" the block you need, like "file source" (a simple and common
 
 If you "don't know" what block you need, you can search for similar terms, like if you want some kind of GUI control, but don't know the name, you can search for "QT" in the search box (provided your in a QT GUI project, which is the default) and it will show you a list. As a last resort, you just read through all the blocks until you find the one you need. Or google can help sometimes...
 
-
+## Throttle Block
+The `throttle block` is useful when you need to limit the rate at which the signal is processed, this is usually used to simply limit CPU utilized, but has a special purpose in relation to the `Video SDL Sink` block (we'll address this later).
 ***
 
 ### Things to know about blocks:

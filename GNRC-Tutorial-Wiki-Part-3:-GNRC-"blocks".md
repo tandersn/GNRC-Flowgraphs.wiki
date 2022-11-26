@@ -30,3 +30,4 @@ The `throttle block` is useful when you need to limit the rate at which the sign
 * Blocks will only connect if their color connector is the same.
   * `uchar to float` will only connect to `purple` blocks on the input, and `orange` blocks on the output.
   * `float to uchar` will only connect to `orange` blocks on the input, and `purple blocks on the output.
+* You can use the UP and DOWN arrow keys as a shortcut to change the block data type.

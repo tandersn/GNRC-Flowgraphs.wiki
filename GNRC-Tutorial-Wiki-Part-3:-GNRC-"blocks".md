@@ -10,7 +10,8 @@ If you "don't know" what block you need, you can search for similar terms, like 
 ## Throttle Block
 The `throttle block` is useful when you need to limit the rate at which the signal is processed, this is usually used to simply limit CPU utilized, but has a special purpose in relation to the `Video SDL Sink` block (we'll address this later).
 ***
-
+## Rail Block
+When converting ranges to prepare for output data types (like to convert u16 float values to u8 Video SDL values as we will do in the first graph creation exercise), it's always a good idea to incorporate a `rail` block and set the values for the target data type (0 - 255 for uchar). When doing the maths, sometimes the resultant values will be outside the desired range, and will cause clipping, which will distort the signal. 
 ### Things to know about blocks:
 * Some blocks can have their input and output types changed if you double click them and look at their properties, changing the data type will change the color of the connectors. E.g., a `File Sink` block can have the input be set to the following types:
   * Byte (purple)
@@ -31,3 +32,4 @@ The `throttle block` is useful when you need to limit the rate at which the sign
   * `uchar to float` will only connect to `purple` blocks on the input, and `orange` blocks on the output.
   * `float to uchar` will only connect to `orange` blocks on the input, and `purple blocks on the output.
 * You can use the UP and DOWN arrow keys as a shortcut to change the block data type.
+* You can use the RIGHT and LEFT arrow keys to rotate blocks adjusting where their input and output connectors are.

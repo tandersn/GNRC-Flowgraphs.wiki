@@ -17,7 +17,7 @@ There is one "odd ball" GUI block in GNRC, which i am very glad for its existenc
 * It's relatively simplistic
 * No matter which of the 2 data types it supports that you select for the input, it wants values in the 0 - 255 range.
 * It will slow the graph down, so is good for preview, but disable it and it's requisite blocks for full processing. 
-
+* You'll want to use a throttle block with the Video SDL Sink, or you will end up with too high of a frame rate. 
 ![](https://github.com/tandersn/GNRC-Flowgraphs/blob/main/z_images/GNRCwiki_videosdl.png)
 
 

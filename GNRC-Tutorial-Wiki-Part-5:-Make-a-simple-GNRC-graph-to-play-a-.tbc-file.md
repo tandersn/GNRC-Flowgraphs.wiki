@@ -35,6 +35,7 @@ When your graph is done, and you play it, it should look something like this:
 ![](https://raw.githubusercontent.com/tandersn/GNRC-Flowgraphs/main/z_images/GNRCwiki_done_demo1.PNG)
 
 > NOTE: The only thing we are really doing here, is converting data types. *If* GNRC suppored u16 data type, and *if* `Video SDL Sink` supported u16 data type, you could simply have a `File Source` connected directly to a `Video SDL Sink` (with possibly a `Throttle` in between`.
+> Also NOTE: It is normal for the fields to be shown this way, that's how they are stored in the file, and how they were transmitted OTA back in the days of analog television.
 
 ***
 A copy of the graph created here can be found in the tutorial github repo: [Here](https://github.com/tandersn/GNRC-Flowgraphs/tree/main/gnrc_tutorial)

@@ -11,6 +11,12 @@ If you "don't know" what block you need, you can search for similar terms, like 
 ***
 
 ### Things to know about blocks:
+* Some blocks can have their input and output types changed if you double click them and look at their properties, changing the data type will change the color of the connectors. E.g., a `File Source` block can have the input be set to the following types:
+  * Byte
+  * Short
+  * Int
+  * Float
+  * Complex
 * Blocks that end in `source` are input or generating blocks. 
   * `Signal source` generates a signal. 
   * `File Source` inputs data from a file.
@@ -20,3 +26,6 @@ If you "don't know" what block you need, you can search for similar terms, like 
 * Blocks that have `QT` in the name have some kind of visual component in the GUI. 
   * `QT Waterfall Sink` is a visual spectrogram. 
   * `QT range` is a slider that allows changing values during run time.
+* Blocks will only connect if their color connector is the same.
+  * `uchar to float` will only connect to `purple` blocks on the input, and `orange` blocks on the output.
+  * `float to uchar` will only connect to `orange` blocks on the input, and `purple blocks on the output.

@@ -12,11 +12,11 @@ If you "don't know" what block you need, you can search for similar terms, like 
 
 ### Things to know about blocks:
 * Some blocks can have their input and output types changed if you double click them and look at their properties, changing the data type will change the color of the connectors. E.g., a `File Source` block can have the input be set to the following types:
-  * Byte
-  * Short
-  * Int
-  * Float
-  * Complex
+  * Byte (purple)
+  * Short (yellow)
+  * Int (green)
+  * Float (orange)
+  * Complex (blue)
 * Blocks that end in `source` are input or generating blocks. 
   * `Signal source` generates a signal. 
   * `File Source` inputs data from a file.

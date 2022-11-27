@@ -5,9 +5,13 @@ To continue on, we are going to learn some new block types, and integrate them i
 We will be learning a few new block types, i won't go into as much details as before, but all the previous information about "blocks" still applies.
 
 ### New Block Types
-- **Virtual Sink** 
->  "Virtual Sink" and "Virtual Source" work together to give you a way to "wrap" the flow of your graph. When you add blocks
+* **Virtual Sink** and **Virtual Source**
+>  "Virtual Sink" and "Virtual Source" work together to give you a way to "wrap" the flow of your graph. You must add both if you add one. Generally, when you add blocks, you add them in a row from left to right. Eventually, you run out of room in the visible workspace. At this point, you have a few options:
+  * You can just scroll the worksheet and keep adding. The drawback is that you can't see all your blocks at once.
+  * You can "rotate" your blocks, so the flow of the graph is kind of like a "Z". I like this way, but a lot of people seem to like to read blocks like they read a book, left to right, next row, etc. etc.
+  * Use a "Virtual Sink" as the last block on a row, and a corresponding "Virtual Source" as the first block on the next row.  
 
-- **Virtual Source**
+
+ 
 - **Stream Demux**
 - **Null Sink**

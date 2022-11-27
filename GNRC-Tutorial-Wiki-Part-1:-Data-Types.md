@@ -68,7 +68,7 @@ The data types in the *-decode suite and GNRC have overlap, but are not identica
 * Commonly used: inside GNRC for processing, SDR applications
 * Integers and Decimals
 ***
-> Note 1: GNRC uses purple for BOTH uchar and char (usigned 8 bit and signed bit). This can lead to issues if you aren't careful. Some blocks don't care between the 2 and only refer to them both as "byte" (file source, file sink). Some blocks don't support this data type at all, so best to convert to something else first thing.
+> Note 1: GNRC uses purple for BOTH uchar and char (usigned 8 bit and signed 8 bit). This can lead to issues if you aren't careful. Some blocks don't care between the 2 and only refer to them both as "byte" (file source, file sink). Some blocks don't support this data type at all, so best to convert to something else first thing.
 ***
 > Note 2: u16 is commonly used in relation to the *-decode project. I have found a way to input u16 files by reading in 2 bytes, multiplying one, and then adding the values. We will get to this below. I also found a way to output u16, however it is so complicated i recommend you just output s16 and if you need u16, convert with `sox`.
 ***

@@ -5,7 +5,8 @@ To continue on, we are going to learn some new block types, and integrate them i
 We will be learning a few new block types, i won't go into as much details as before, but all the previous information about "blocks" still applies.
 
 ### New Block Types
-- **Virtual Sink** >  "Virtual Sink" and "Virtual Source" work together to give you a way to "wrap" the flow of your graph. When you add blocks
+- **Virtual Sink** 
+>  "Virtual Sink" and "Virtual Source" work together to give you a way to "wrap" the flow of your graph. When you add blocks
 
 - **Virtual Source**
 - **Stream Demux**
